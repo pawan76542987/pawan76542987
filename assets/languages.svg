@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="832" height="219" viewBox="0 0 832 219" role="img" aria-labelledby="t d">
-<title id="t">Language distribution</title><desc id="d">JavaScript 46.3%, HTML 16.5%, Jupyter Notebook 14.8%, TypeScript 9.6%, Python 5.7%, Remaining languages 7.2%</desc>
+<title id="t">Language distribution</title><desc id="d">JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.6%, Python 6.1%, Remaining languages 7.1%</desc>
 <rect width="832" height="219" rx="15" fill="#101b30"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="26" y="38" fill="#f2f7ff" font-size="25" text-anchor="start" font-weight="600">Language share by bytes</text>
-<rect x="26" y="58" width="361.18" height="17" fill="#72b4ff"/>
+<rect x="26" y="58" width="359.84" height="17" fill="#72b4ff"/>
 <circle cx="32" cy="108" r="6" fill="#72b4ff"/>
 <text x="48" y="115" fill="#f2f7ff" font-size="20" text-anchor="start" font-weight="400">JavaScript</text>
-<text x="404" y="115" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">46.3%</text>
-<rect x="387.18" y="58" width="128.35" height="17" fill="#b69aff"/>
+<text x="404" y="115" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">46.1%</text>
+<rect x="385.84" y="58" width="127.88" height="17" fill="#b69aff"/>
 <circle cx="432" cy="108" r="6" fill="#b69aff"/>
 <text x="448" y="115" fill="#f2f7ff" font-size="20" text-anchor="start" font-weight="400">HTML</text>
-<text x="804" y="115" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">16.5%</text>
-<rect x="515.53" y="58" width="115.18" height="17" fill="#65ebbd"/>
+<text x="804" y="115" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">16.4%</text>
+<rect x="513.72" y="58" width="114.75" height="17" fill="#65ebbd"/>
 <circle cx="32" cy="146" r="6" fill="#65ebbd"/>
 <text x="48" y="153" fill="#f2f7ff" font-size="20" text-anchor="start" font-weight="400">Jupyter Notebook</text>
-<text x="404" y="153" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">14.8%</text>
-<rect x="630.71" y="58" width="74.81" height="17" fill="#ffba80"/>
+<text x="404" y="153" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">14.7%</text>
+<rect x="628.47" y="58" width="74.52" height="17" fill="#ffba80"/>
 <circle cx="432" cy="146" r="6" fill="#ffba80"/>
 <text x="448" y="153" fill="#f2f7ff" font-size="20" text-anchor="start" font-weight="400">TypeScript</text>
 <text x="804" y="153" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">9.6%</text>
-<rect x="705.52" y="58" width="44.52" height="17" fill="#f395c2"/>
+<rect x="702.99" y="58" width="47.26" height="17" fill="#f395c2"/>
 <circle cx="32" cy="184" r="6" fill="#f395c2"/>
 <text x="48" y="191" fill="#f2f7ff" font-size="20" text-anchor="start" font-weight="400">Python</text>
-<text x="404" y="191" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">5.7%</text>
-<rect x="750.04" y="58" width="55.96" height="17" fill="#a0aec4"/>
+<text x="404" y="191" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">6.1%</text>
+<rect x="750.25" y="58" width="55.75" height="17" fill="#a0aec4"/>
 <circle cx="432" cy="184" r="6" fill="#a0aec4"/>
 <text x="448" y="191" fill="#f2f7ff" font-size="20" text-anchor="start" font-weight="400">Remaining languages</text>
-<text x="804" y="191" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">7.2%</text>
+<text x="804" y="191" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">7.1%</text>
 </g>
 </svg>
