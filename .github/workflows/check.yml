@@ -37,4 +37,7 @@ jobs:
           else
             echo "Live data changed since the checked-in snapshot."
             git diff --stat -- README.md assets
+            # Show changed public calendar counts without printing untrusted PR titles.
+            git diff -U0 -- assets/calendar.svg |
+              sed -nE 's/^([-+]).*<title>([0-9-]+ · [0-9]+)<\/title>.*/\1 \2/p'
           fi
