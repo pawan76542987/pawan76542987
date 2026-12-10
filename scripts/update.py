@@ -49,23 +49,32 @@ def listing(prs, merged):
     return "\n".join(lines) or "None currently listed."
 
 
-def sections(data, current, longest, language_alt):
+def sections(data, current, longest, language_alt, activity_alt):
     ext = data["external"]
     n, merged, active, closed, rate = totals(ext)
     orgs = ", ".join(data["orgs"]) or "none"
-    external = f"""### External pull requests · all available years
-
-**{n} authored** · {merged} merged · {active} open · {closed} closed without merging · **{rate} merged**
-
-These PRs span **{data['targets']} repositories** owned by other developers or by **{len(data['orgs'])} organizations** ({orgs}).
+    merged_targets = len({p["repo"] for p in ext if p["merged"]})
+    external = f"""**{merged} pull requests merged across {merged_targets} external repositories.**
 
 ### Recently merged
 
 {listing(ext, True)}
 
-### Open work
+<details>
+<summary>Open work and all-time external PR totals</summary>
 
 {listing(ext, False)}
+
+Across all outcomes, I’ve submitted {n} public PRs to {data['targets']} external repositories, including those owned by {len(data['orgs'])} organizations ({orgs}).
+
+| External PRs | All available years |
+| --- | ---: |
+| Merged | {merged} |
+| Open | {active} |
+| Closed without merging | {closed} |
+| Merged as a share of all submitted | {rate} |
+
+</details>
 
 [All external pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3A{github.USER}+-user%3A{github.USER}&type=pullrequests) · [All authored pull requests](https://github.com/search?q=is%3Apr+author%3A{github.USER}+is%3Apublic&type=pullrequests)"""
     n, merged, active, closed, rate = totals(data["prs"])
@@ -73,6 +82,9 @@ These PRs span **{data['targets']} repositories** owned by other developers or b
     ytd = sum(v for d, v in days.items() if d.startswith(str(year)))
     latest = max((d for d, v in days.items() if v), default="none")
     activity = f"""**{year} to date** · {ytd:,} calendar contributions · {data['commits']:,} public commits by author date on indexed default branches
+
+<details>
+<summary>All-time contributions, pull requests, issues and reviews</summary>
 
 | Public profile | All available years |
 | --- | ---: |
@@ -86,15 +98,26 @@ These PRs span **{data['targets']} repositories** owned by other developers or b
 | Reviews submitted | {data['submitted']} |
 | Distinct pull requests reviewed | {data['reviews']} |
 
+</details>
+
 I currently own **{data['repos']} public repositories** with **{data['stars']} stars** in total. Language shares use code bytes across my public non-forks.
 
 ![Language share by bytes · {language_alt}](assets/languages.svg)
 
 The charts cover 52 weeks ending with my latest active day ({latest}). Streaks use the full calendar since I joined.
 
-![Weekly GitHub contributions](assets/activity.svg)
+![{activity_alt}](assets/activity.svg)
 
-![Current streak of {current} days and longest streak of {longest} days](assets/streak.svg)"""
+![Current streak of {current} days and longest streak of {longest} days](assets/streak.svg)
+
+<details>
+<summary>Read the charts as text</summary>
+
+- **Weekly activity** · {activity_alt}
+- **Streaks** · {current} days current, {longest} days longest
+- **Language share by bytes** · {language_alt}
+
+</details>"""
     return {"external": external, "activity": activity}
 
 
@@ -111,8 +134,11 @@ def write(data, root=ROOT):
     current, longest = streaks(data["days"])
     readme = root / "README.md"
     charts = art.render(data["days"], data["languages"], current, longest)
-    description = ElementTree.fromstring(charts["languages.svg"]).findtext("{http://www.w3.org/2000/svg}desc")
-    updated = replace(readme.read_text(), sections(data, current, longest, title(description)))
+    def description(name):
+        return title(ElementTree.fromstring(charts[name]).findtext("{http://www.w3.org/2000/svg}desc"))
+
+    blocks = sections(data, current, longest, description("languages.svg"), description("activity.svg"))
+    updated = replace(readme.read_text(), blocks)
     files = {readme: updated}
     for name, svg in charts.items():
         ElementTree.fromstring(svg)

@@ -75,7 +75,7 @@ def weekly_chart(weeks, start, end):
                label(26, 206, start), label(806, 206, end, anchor="end")]
     for (x, y), n in zip(points, weeks):
         content.append(f'<circle cx="{x}" cy="{y}" r="4" fill="{MINT if peak and n == peak else BLUE}"><title>{n}</title></circle>')
-    return svg("Weekly contributions", f"{sum(weeks)} contributions over 52 weeks. Final week may be partial.",
+    return svg("Weekly contributions", f"{sum(weeks)} contributions over 52 weeks. Peak week totaled {peak}. Final week may be partial.",
                226, content)
 
 

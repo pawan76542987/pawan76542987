@@ -9,7 +9,7 @@ The profile appears when the public repository named `pawan76542987` contains th
 
 ## Permissions and cost
 
-No custom secrets, PAT, paid service, package installation or external chart host is required. GitHub supplies a short-lived `GITHUB_TOKEN`. The refresh job requests contents write for the generated commit and read access to issues and pull requests for searches and reviews. The separate pull request check has read-only contents access and runs offline tests. Neither workflow persists checkout credentials.
+No custom secrets, PAT, paid service, package installation or external chart host is required. GitHub supplies a short-lived `GITHUB_TOKEN`. The refresh job requests contents write for the generated commit and read access to issues and pull requests for searches and reviews. The pull request check runs offline tests. On branches in this repository it also runs the collector and renderer with read-only access to contents, issues and pull requests. This checks live GraphQL calendar data and cross-repository REST results without publishing. Neither workflow persists checkout credentials.
 
 The scheduled job makes a normal fast-forward push to the default branch **after you merge the workflow**. If repository rules prohibit bot pushes, the job will fail safely. Keep protections in place and run the local refresh on a review branch instead, or adopt a separate reviewed PR publishing process. No force push or branch protection bypass is used.
 
