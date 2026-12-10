@@ -99,14 +99,14 @@ I’m studying data structures and algorithms in C++ and building more experienc
 
 <!-- activity:start -->
 
-**2026 to date** · 143 calendar contributions · 80 public commits by author date on indexed default branches
+**2026 to date** · 142 calendar contributions · 80 public commits by author date on indexed default branches
 
 <details>
 <summary>All-time contributions, pull requests, issues and reviews</summary>
 
 | Public profile | All available years |
 | --- | ---: |
-| Calendar contributions since joining | 150 |
+| Calendar contributions since joining | 149 |
 | Pull requests authored, including my repositories | 24 |
 | Merged | 7 |
 | Open | 5 |
@@ -124,14 +124,14 @@ I currently own **39 public repositories** with **2 stars** in total. Language s
 
 The charts cover 52 weeks ending with my latest active day (2026-12-10). Streaks use the full calendar since I joined.
 
-![143 contributions over 52 weeks. Peak week totaled 16. Final week may be partial.](assets/activity.svg)
+![142 contributions over 52 weeks. Peak week totaled 16. Final week may be partial.](assets/activity.svg)
 
 ![Current streak of 1 day and longest streak of 7 days](assets/streak.svg)
 
 <details>
 <summary>Read the charts as text</summary>
 
-- **Weekly activity** · 143 contributions over 52 weeks. Peak week totaled 16. Final week may be partial.
+- **Weekly activity** · 142 contributions over 52 weeks. Peak week totaled 16. Final week may be partial.
 - **Streaks** · Current streak of 1 day and longest streak of 7 days
 - **Language share by bytes** · JavaScript 46.3%, HTML 16.5%, Jupyter Notebook 14.8%, TypeScript 9.6%, Python 5.7%, Remaining languages 7.2%
 
