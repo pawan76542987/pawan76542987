@@ -1,27 +1,131 @@
-# 💫 About Me:
-🔭 I’m currently working on full-stack web development projects and improving my problem-solving skills.<br><br>👯 I’m looking to collaborate on open-source projects, especially in web development and AI/ML.<br><br>🤝 I’m looking for help with Data Structures & Algorithms, system design fundamentals, and building scalable applications.<br><br>🌱 I’m currently learning React.js, Node.js, advanced C++, and Data Structures & Algorithms.<br><br>💬 Ask me about HTML, CSS, JavaScript, C++, Git, and GitHub.<br><br>⚡ Fun fact: I’m a basketball player who enjoys coding, solving problems, and learning new technologies.
+![Pawan Uniyara · Software engineering](assets/header.svg)
 
+**Seeking a Summer 2027 software engineering internship.** I’m studying Computer Science and Engineering (AI & ML), with a B.Tech expected in 2029.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pawan_mali002) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pawan-uniyara-595b1a37b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pmm60718@GMAIL.COM) 
+I build full-stack applications and contribute to open source. Lately I’ve been working on how to test the code behind a feature, from checking which passages an AI tutor retrieves to catching a broken dependency lockfile in CI. I’m also interested in cybersecurity. Away from the keyboard, I play basketball.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=pawan76542987&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=pawan76542987&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=pawan76542987&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[Portfolio](https://pawa-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pawan-uniyara-595b1a37b/) · [Email](mailto:pmm60718@gmail.com) · [All repositories](https://github.com/pawan76542987?tab=repositories)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=pawan76542987&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## Selected projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### [AI Tutor](https://github.com/pawan76542987/main)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=pawan76542987&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Students can ask questions and take quizzes grounded in their course notes. I use a Hit@5 benchmark to check whether the retriever finds a relevant passage among its first five results.
 
----
-[![](https://komarev.com/ghpvc/?username=pawan76542987&icon=0&color=0)](https://visitcount.itsvg.in)
+*Python · Streamlit · NumPy · Gemini*
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### [Multi-vendor marketplace](https://github.com/pawan76542987/demo-website)
+
+Buyers can check out across several stores in one order. Each seller manages the items that belong to their store. The project includes simulated payments and API tests.
+
+*React · Node.js · Express · MongoDB*
+
+### [FixMyCampus](https://github.com/pawan76542987/fixmycampus)
+
+Students can report maintenance problems, upvote existing reports and follow repairs through resolution.
+
+*Node.js · Express · EJS · MongoDB*
+
+### [StreamFlix](https://github.com/pawan76542987/StreamFlix) · [Try the demo](https://stream-flix-nu-eight.vercel.app/)
+
+A streaming interface prototype that keeps watchlists and playback progress separate for each profile in the same browser.
+
+*React · TypeScript · Vite*
+
+### [Personal portfolio](https://github.com/pawan76542987/portfolio-website) · [Visit the site](https://pawa-portfolio.vercel.app/)
+
+A home for my project case studies, with selectable themes and optional interface sounds synthesized in the browser.
+
+*Next.js · TypeScript · Web Audio*
+
+## Open source
+
+Two contributions worth a look are the [statistics endpoint in Omni](https://github.com/Fall1ar/Omni/pull/41) and the [selection example I corrected in the p5.js documentation](https://github.com/processing/p5.js/pull/9431).
+
+<!-- external:start -->
+
+### External pull requests · all available years
+
+**20 authored** · 7 merged · 3 open · 10 closed without merging · **35.0% merged**
+
+These PRs span **8 repositories** owned by other developers or by **3 organizations** (labthings, processing, tldr-pages).
+
+### Recently merged
+
+- [Haseeb-MernStack/commune#650](https://github.com/Haseeb-MernStack/commune/pull/650) · Merged 2026-12-08<br>
+  ci: use npm ci in workflows so a broken lockfile fails before merge
+- [labthings/labthings-fastapi#440](https://github.com/labthings/labthings-fastapi/pull/440) · Merged 2026-12-07<br>
+  Raise minimum AnyIO version to 4.14
+- [Haseeb-MernStack/commune#614](https://github.com/Haseeb-MernStack/commune/pull/614) · Merged 2026-12-06<br>
+  fix\(web\): improve focus outline contrast and visibility
+- [Fall1ar/Omni#42](https://github.com/Fall1ar/Omni/pull/42) · Merged 2026-12-05<br>
+  feat\(hub\): validate plugin types with an enum
+
+### Open work
+
+- [tldr-pages/tldr#25503](https://github.com/tldr-pages/tldr/pull/25503) · Open<br>
+  git-switch: add Hindi translation
+- [hub-anand14/-product-review-management-system#10](https://github.com/hub-anand14/-product-review-management-system/pull/10) · Open<br>
+  fix: improve product listing and clean backend comments
+- [vikas0799/hypercode#39](https://github.com/vikas0799/hypercode/pull/39) · Open<br>
+  pawan file
+
+[All external pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Apawan76542987+-user%3Apawan76542987&type=pullrequests) · [All authored pull requests](https://github.com/search?q=is%3Apr+author%3Apawan76542987+is%3Apublic&type=pullrequests)
+
+<!-- external:end -->
+
+## Tools and practice
+
+- **Web** · JavaScript, TypeScript, HTML, CSS, React and Next.js
+- **Backend** · Node.js, Express and MongoDB
+- **AI and data** · Python, NumPy and Streamlit
+- **Development** · Git, GitHub Actions and Vercel
+
+I’m studying data structures and algorithms in C++ and building more experience with React, Node.js and backend development.
+
+[LeetCode](https://leetcode.com/u/pawan_mali002/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/pmm60c7ch) · [CodeChef](https://www.codechef.com/users/pawan_mali002)
+
+## GitHub activity
+
+<!-- activity:start -->
+
+**2026 to date** · 142 calendar contributions · 80 public commits by author date on indexed default branches
+
+| Public profile | All available years |
+| --- | ---: |
+| Calendar contributions since joining | 149 |
+| Pull requests authored, including my repositories | 23 |
+| Merged | 7 |
+| Open | 4 |
+| Closed without merging | 12 |
+| Merged as a share of all authored | 30.4% |
+| Issues opened | 0 |
+| Reviews submitted | 1 |
+| Distinct pull requests reviewed | 1 |
+
+I currently own **39 public repositories** with **2 stars** in total. Language shares use code bytes across my public non-forks.
+
+![Language share by bytes · JavaScript 46.3%, HTML 16.5%, Jupyter Notebook 14.8%, TypeScript 9.6%, Python 5.7%, Remaining languages 7.2%](assets/languages.svg)
+
+The charts cover 52 weeks ending with my latest active day (2026-12-08). Streaks use the full calendar since I joined.
+
+![Weekly GitHub contributions](assets/activity.svg)
+
+![Current streak of 0 days and longest streak of 7 days](assets/streak.svg)
+
+<!-- activity:end -->
+
+<details>
+<summary>Explore the contribution calendar and achievements</summary>
+
+The same daily activity appears in two views. Taller blocks and brighter squares indicate busier days. The animated trail visits active dates when motion is enabled.
+
+![Isometric daily contribution calendar](assets/calendar.svg)
+
+![Animated trail across active contribution days](assets/snake.svg)
+
+[![GitHub achievements including Pull Shark and Quickdraw](assets/achievements.svg)](https://github.com/pawan76542987?tab=achievements)
+
+</details>
+
+[How the numbers are calculated](docs/MAINTENANCE.md) · [Refresh history](https://github.com/pawan76542987/pawan76542987/actions)

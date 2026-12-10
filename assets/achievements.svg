@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="832" height="106" viewBox="0 0 832 106" role="img" aria-labelledby="title">
+  <title id="title">Selected GitHub achievements · Pull Shark and Quickdraw</title>
+  <rect width="832" height="106" rx="15" fill="#101b30"/>
+  <g fill="none" stroke-width="3" stroke-linejoin="round">
+    <path stroke="#72b4ff" d="M29 65Q42 56 43 31Q64 38 66 65M26 69q6 5 12 0t12 0t12 0t12 0"/>
+    <path stroke="#65ebbd" d="M472 27l-28 31h18l-5 21 29-34h-18z"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="28" fill="#f2f7ff">
+    <text x="96" y="63">Pull Shark</text><text x="510" y="63">Quickdraw</text>
+  </g>
+</svg>
