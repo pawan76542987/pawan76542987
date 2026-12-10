@@ -99,19 +99,19 @@ I’m studying data structures and algorithms in C++ and building more experienc
 
 <!-- activity:start -->
 
-**2026 to date** · 142 calendar contributions · 80 public commits by author date on indexed default branches
+**2026 to date** · 143 calendar contributions · 80 public commits by author date on indexed default branches
 
 <details>
 <summary>All-time contributions, pull requests, issues and reviews</summary>
 
 | Public profile | All available years |
 | --- | ---: |
-| Calendar contributions since joining | 149 |
-| Pull requests authored, including my repositories | 23 |
+| Calendar contributions since joining | 150 |
+| Pull requests authored, including my repositories | 24 |
 | Merged | 7 |
-| Open | 4 |
+| Open | 5 |
 | Closed without merging | 12 |
-| Merged as a share of all authored | 30.4% |
+| Merged as a share of all authored | 29.2% |
 | Issues opened | 0 |
 | Reviews submitted | 1 |
 | Distinct pull requests reviewed | 1 |
@@ -122,17 +122,17 @@ I currently own **39 public repositories** with **2 stars** in total. Language s
 
 ![Language share by bytes · JavaScript 46.3%, HTML 16.5%, Jupyter Notebook 14.8%, TypeScript 9.6%, Python 5.7%, Remaining languages 7.2%](assets/languages.svg)
 
-The charts cover 52 weeks ending with my latest active day (2026-12-08). Streaks use the full calendar since I joined.
+The charts cover 52 weeks ending with my latest active day (2026-12-10). Streaks use the full calendar since I joined.
 
-![142 contributions over 52 weeks. Peak week totaled 16. Final week may be partial.](assets/activity.svg)
+![143 contributions over 52 weeks. Peak week totaled 16. Final week may be partial.](assets/activity.svg)
 
-![Current streak of 0 days and longest streak of 7 days](assets/streak.svg)
+![Current streak of 1 day and longest streak of 7 days](assets/streak.svg)
 
 <details>
 <summary>Read the charts as text</summary>
 
-- **Weekly activity** · 142 contributions over 52 weeks. Peak week totaled 16. Final week may be partial.
-- **Streaks** · 0 days current, 7 days longest
+- **Weekly activity** · 143 contributions over 52 weeks. Peak week totaled 16. Final week may be partial.
+- **Streaks** · Current streak of 1 day and longest streak of 7 days
 - **Language share by bytes** · JavaScript 46.3%, HTML 16.5%, Jupyter Notebook 14.8%, TypeScript 9.6%, Python 5.7%, Remaining languages 7.2%
 
 </details>

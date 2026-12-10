@@ -12,6 +12,7 @@ class ChartTests(unittest.TestCase):
         charts = render(days, languages, 1, 3)
         self.assertEqual(charts, render(dict(days, **{"2026-01-05": 0}),
                                         dict(reversed(list(languages.items()))), 1, 3))
+        self.assertIn("Current 1 day. Longest 3 days.", charts["streak.svg"])
         self.assertIn("7 contributions", charts["activity.svg"])
         self.assertIn("Peak  4", charts["activity.svg"])
         self.assertIn("C&amp;&lt; 50.0%", charts["languages.svg"])

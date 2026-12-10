@@ -32,3 +32,9 @@ jobs:
           PY
           python3 -m unittest discover -s tests -v
           git diff --check
+          if git diff --quiet -- README.md assets; then
+            echo "Live output matches the checked-in profile."
+          else
+            echo "Live data changed since the checked-in snapshot."
+            git diff --stat -- README.md assets
+          fi

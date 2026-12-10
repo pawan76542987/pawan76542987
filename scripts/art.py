@@ -54,13 +54,17 @@ def languages_chart(languages):
                105 + 38 * ((len(rows)+1)//2), content)
 
 
+def duration(count):
+    return f"{count:,} day" + ("" if count == 1 else "s")
+
+
 def streak_chart(current, longest):
     content = ['<path d="M416 22v79" stroke="#344565"/>']
     for x, name, count, color in [(28, "Current streak", current, MINT),
                                   (444, "Longest streak", longest, "#baa5ff")]:
         content.extend([label(x, 40, name, 23),
-                        label(x, 89, f"{count:,} day" + ("" if count == 1 else "s"), 39, color, weight=700)])
-    return svg("Contribution streaks", f"Current {current} days. Longest {longest} days.", 122, content)
+                        label(x, 89, duration(count), 39, color, weight=700)])
+    return svg("Contribution streaks", f"Current {duration(current)}. Longest {duration(longest)}.", 122, content)
 
 
 def weekly_chart(weeks, start, end):

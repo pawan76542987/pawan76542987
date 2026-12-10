@@ -81,6 +81,7 @@ Across all outcomes, I’ve submitted {n} public PRs to {data['targets']} extern
     days, year = data["days"], data["year"]
     ytd = sum(v for d, v in days.items() if d.startswith(str(year)))
     latest = max((d for d, v in days.items() if v), default="none")
+    streak_text = f"Current streak of {art.duration(current)} and longest streak of {art.duration(longest)}"
     activity = f"""**{year} to date** · {ytd:,} calendar contributions · {data['commits']:,} public commits by author date on indexed default branches
 
 <details>
@@ -108,13 +109,13 @@ The charts cover 52 weeks ending with my latest active day ({latest}). Streaks u
 
 ![{activity_alt}](assets/activity.svg)
 
-![Current streak of {current} days and longest streak of {longest} days](assets/streak.svg)
+![{streak_text}](assets/streak.svg)
 
 <details>
 <summary>Read the charts as text</summary>
 
 - **Weekly activity** · {activity_alt}
-- **Streaks** · {current} days current, {longest} days longest
+- **Streaks** · {streak_text}
 - **Language share by bytes** · {language_alt}
 
 </details>"""
