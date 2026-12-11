@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="832" height="122" viewBox="0 0 832 122" role="img" aria-labelledby="t d">
-<title id="t">Contribution streaks</title><desc id="d">Current 1 day. Longest 7 days.</desc>
+<title id="t">Contribution streaks</title><desc id="d">Current 2 days. Longest 7 days.</desc>
 <rect width="832" height="122" rx="15" fill="#101b30"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <path d="M416 22v79" stroke="#344565"/>
 <text x="28" y="40" fill="#bfd0ea" font-size="23" text-anchor="start" font-weight="400">Current streak</text>
-<text x="28" y="89" fill="#65ebbd" font-size="39" text-anchor="start" font-weight="700">1 day</text>
+<text x="28" y="89" fill="#65ebbd" font-size="39" text-anchor="start" font-weight="700">2 days</text>
 <text x="444" y="40" fill="#bfd0ea" font-size="23" text-anchor="start" font-weight="400">Longest streak</text>
 <text x="444" y="89" fill="#baa5ff" font-size="39" text-anchor="start" font-weight="700">7 days</text>
 </g>
