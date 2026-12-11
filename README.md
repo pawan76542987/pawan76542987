@@ -1,52 +1,42 @@
-![Pawan Uniyara · Software engineering](assets/header.svg)
+![Pawan Uniyara · Full-stack development and public contributions · Seeking a Summer 2027 software engineering internship](assets/header.svg)
 
-**Seeking a Summer 2027 software engineering internship.** I’m studying Computer Science and Engineering (AI & ML), with a B.Tech expected in 2029.
+[![Portfolio](assets/links/portfolio.svg)](https://pawa-portfolio.vercel.app/) [![LinkedIn](assets/links/linkedin.svg)](https://www.linkedin.com/in/pawan-uniyara-595b1a37b/) [![Email](assets/links/mail.svg)](mailto:pmm60718@gmail.com) [![GitHub repositories](assets/links/github.svg)](https://github.com/pawan76542987?tab=repositories)
 
-I build full-stack applications and study how to test them. My merged contributions include a [statistics API for Omni](https://github.com/Fall1ar/Omni/pull/41) and a [CI change in Commune](https://github.com/Haseeb-MernStack/commune/pull/650) that makes builds reject mismatched dependency lockfiles.
+I’m **Pawan Uniyara**, a B.Tech Computer Science and Engineering student specializing in AI & ML, expecting to graduate in **2029**. I build full-stack applications and study how to test them. **I’m looking for a Summer 2027 software engineering internship.**
 
-I’m also interested in open source and cybersecurity. Away from the keyboard, I play basketball.
+<!-- summary:start -->
 
-[Portfolio](https://pawa-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pawan-uniyara-595b1a37b/) · [Email](mailto:pmm60718@gmail.com) · [All repositories](https://github.com/pawan76542987?tab=repositories)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
+  <img src="assets/stats.svg" alt="24 authored PRs, 8 merged and 7 external merges across all available years. 86 public commits in 2026 to date. Current streak of 1 day and longest streak of 7 days.">
+</picture>
+
+<!-- summary:end -->
 
 ## Selected projects
 
-### [AI Tutor](https://github.com/pawan76542987/main)
+<p>
+<a href="https://github.com/pawan76542987/main"><img src="assets/projects/tutor.svg" width="49%" alt="AI Tutor · Python, Streamlit and Gemini"></a>
+<a href="https://github.com/pawan76542987/demo-website"><img src="assets/projects/market.svg" width="49%" alt="Multi-vendor marketplace · React, Express and MongoDB"></a><br>
+<a href="https://github.com/pawan76542987/fixmycampus"><img src="assets/projects/campus.svg" width="49%" alt="FixMyCampus · Node.js, EJS and MongoDB"></a>
+<a href="https://github.com/pawan76542987/StreamFlix"><img src="assets/projects/stream.svg" width="49%" alt="StreamFlix · React, TypeScript and Vite"></a><br>
+<a href="https://github.com/pawan76542987/portfolio-website"><img src="assets/projects/folio.svg" width="49%" alt="Personal portfolio · Next.js and Web Audio"></a>
+<a href="https://github.com/pawan76542987?tab=repositories"><img src="assets/projects/more.svg" width="49%" alt="Browse all repositories"></a>
+</p>
 
-Students can ask questions and take quizzes grounded in their course notes. A five-question Hit@5 benchmark checks whether any of the first five retrieved passages contains an expected keyword.
+- **[AI Tutor](https://github.com/pawan76542987/main)** turns course notes into guided questions and quizzes. A five-question benchmark checks for expected keywords in the first five passages retrieved.
+- **[Multi-vendor marketplace](https://github.com/pawan76542987/demo-website)** supports cross-store orders, seller-specific fulfillment and simulated payments. The repository includes API tests.
+- **[FixMyCampus](https://github.com/pawan76542987/fixmycampus)** lets students report maintenance issues, upvote urgent repairs and track their resolution.
+- **[StreamFlix](https://github.com/pawan76542987/StreamFlix)** keeps watchlists and playback progress separate for each profile in the browser. [Try the demo](https://stream-flix-nu-eight.vercel.app/)
+- **[Personal portfolio](https://github.com/pawan76542987/portfolio-website)** pairs project case studies with selectable themes and optional interface sounds synthesized in the browser. [Visit the site](https://pawa-portfolio.vercel.app/)
 
-*Python · Streamlit · NumPy · Gemini*
+## External contributions
 
-### [Multi-vendor marketplace](https://github.com/pawan76542987/demo-website)
-
-Buyers can check out across several stores in one order. Each seller manages the items that belong to their store. The project includes simulated payments and API tests.
-
-*React · Node.js · Express · MongoDB*
-
-### [FixMyCampus](https://github.com/pawan76542987/fixmycampus)
-
-Students can report maintenance problems, upvote existing reports and follow repairs through resolution.
-
-*Node.js · Express · EJS · MongoDB*
-
-### [StreamFlix](https://github.com/pawan76542987/StreamFlix) · [Try the demo](https://stream-flix-nu-eight.vercel.app/)
-
-A streaming interface prototype that keeps watchlists and playback progress separate for each profile in the same browser.
-
-*React · TypeScript · Vite*
-
-### [Personal portfolio](https://github.com/pawan76542987/portfolio-website) · [Visit the site](https://pawa-portfolio.vercel.app/)
-
-A home for my project case studies, with selectable themes and optional interface sounds synthesized in the browser.
-
-*Next.js · TypeScript · Web Audio*
-
-## Contributions to other public repositories
-
-Alongside backend and CI work, I [corrected a selection example in the p5.js documentation](https://github.com/processing/p5.js/pull/9431).
+I added a statistics endpoint to Omni, updated Commune’s CI to reject mismatched dependency lockfiles, and corrected a dropdown example in the p5.js documentation. [Omni #41](https://github.com/Fall1ar/Omni/pull/41) · [Commune #650](https://github.com/Haseeb-MernStack/commune/pull/650) · [p5.js #9431](https://github.com/processing/p5.js/pull/9431)
 
 <!-- external:start -->
 
-**7 pull requests merged across 5 external repositories.**
+![7 merged PRs across 5 external repositories. 20 submitted, 3 open and 10 closed without merging.](assets/external.svg)
 
 ### Recently merged
 
@@ -59,8 +49,7 @@ Alongside backend and CI work, I [corrected a selection example in the p5.js doc
 - [Fall1ar/Omni#42](https://github.com/Fall1ar/Omni/pull/42) · Merged 2026-12-05<br>
   feat\(hub\): validate plugin types with an enum
 
-<details>
-<summary>Open work and all-time external PR totals</summary>
+### Open pull requests
 
 - [tldr-pages/tldr#25503](https://github.com/tldr-pages/tldr/pull/25503) · Open<br>
   git-switch: add Hindi translation
@@ -68,6 +57,9 @@ Alongside backend and CI work, I [corrected a selection example in the p5.js doc
   fix: improve product listing and clean backend comments
 - [vikas0799/hypercode#39](https://github.com/vikas0799/hypercode/pull/39) · Open<br>
   pawan file
+
+<details>
+<summary>All-time external PR totals</summary>
 
 Across all outcomes, I’ve submitted 20 public PRs to 8 external repositories, including those owned by 3 organizations (labthings, processing, tldr-pages).
 
@@ -86,14 +78,24 @@ Across all outcomes, I’ve submitted 20 public PRs to 8 external repositories, 
 
 ## Tools and practice
 
-- **Web** · JavaScript, TypeScript, HTML, CSS, React and Next.js
-- **Backend** · Node.js, Express and MongoDB
-- **AI and data** · Python, NumPy and Streamlit
-- **Development** · Git, GitHub Actions and Vercel
+**Web**<br>
+![HTML5](assets/tools/html5.svg) ![CSS3](assets/tools/css3.svg)
+![JavaScript](assets/tools/js.svg) ![TypeScript](assets/tools/ts.svg) ![React](assets/tools/react.svg) ![Next.js](assets/tools/next.svg)
 
-I’m studying data structures and algorithms in C++ and building more experience with React, Node.js and backend development.
+**Backend**<br>
+![Node.js](assets/tools/node.svg) ![Express](assets/tools/express.svg) ![MongoDB](assets/tools/mongo.svg)
 
-[LeetCode](https://leetcode.com/u/pawan_mali002/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/pmm60c7ch) · [CodeChef](https://www.codechef.com/users/pawan_mali002)
+**AI and data**<br>
+![Python](assets/tools/python.svg) ![NumPy](assets/tools/numpy.svg) ![Streamlit](assets/tools/streamlit.svg)
+
+**Development**<br>
+![Git](assets/tools/git.svg) ![GitHub Actions](assets/tools/actions.svg) ![Vercel](assets/tools/vercel.svg)
+
+![C++](assets/tools/cpp.svg)
+
+I’m practicing **data structures and algorithms in C++** and building more experience with React, Node.js and backend development. I’m also interested in cybersecurity. Away from the keyboard, I play basketball.
+
+[![LeetCode](assets/links/leet.svg)](https://leetcode.com/u/pawan_mali002/) [![GeeksforGeeks](assets/links/gfg.svg)](https://www.geeksforgeeks.org/profile/pmm60c7ch) [![CodeChef](assets/links/chef.svg)](https://www.codechef.com/users/pawan_mali002)
 
 ## GitHub activity
 
@@ -118,40 +120,35 @@ I’m studying data structures and algorithms in C++ and building more experienc
 
 </details>
 
-I currently own **39 public repositories** with **2 stars** in total. Language shares use code bytes across my public non-forks.
-
-![Language share by bytes · JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.6%, Python 6.1%, Remaining languages 7.1%](assets/languages.svg)
+I currently own **39 public repositories** with **2 stars** in total.
 
 The charts cover 52 weeks ending with my latest active day (2026-12-10). Streaks use the full calendar since I joined.
 
 ![148 contributions over 52 weeks. Peak week totaled 16. Final week may be partial.](assets/activity.svg)
 
-![Current streak of 1 day and longest streak of 7 days](assets/streak.svg)
+![Isometric daily contribution calendar. Taller blocks indicate busier days.](assets/calendar.svg)
+
+[![Animated snake following active contribution days](assets/snake.svg)](assets/snake.svg)
+
+### Language distribution
+
+Language shares use code bytes across my public non-fork repositories.
+
+![Language share by bytes · JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.6%, Python 6.1%, Remaining languages 7.1%](assets/languages.svg)
 
 <details>
 <summary>Read the charts as text</summary>
 
 - **Weekly activity** · 148 contributions over 52 weeks. Peak week totaled 16. Final week may be partial.
-- **Streaks** · Current streak of 1 day and longest streak of 7 days
+- **Streaks** · Current 1 day. Longest 7 days.
 - **Language share by bytes** · JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.6%, Python 6.1%, Remaining languages 7.1%
 
 </details>
 
 <!-- activity:end -->
 
-<details>
-<summary>Explore the contribution calendar and achievements</summary>
+## GitHub achievements
 
-The same daily activity appears in two views. Taller blocks and brighter squares indicate busier days. The animated trail visits active dates when motion is enabled.
+[![GitHub achievements · Pull Shark and Quickdraw](assets/achievements.svg)](https://github.com/pawan76542987?tab=achievements)
 
-![Isometric daily contribution calendar](assets/calendar.svg)
-
-![Animated trail across active contribution days](assets/snake.svg)
-
-[Open the contribution animation](assets/snake.svg)
-
-[![GitHub achievements including Pull Shark and Quickdraw](assets/achievements.svg)](https://github.com/pawan76542987?tab=achievements)
-
-</details>
-
-[How the numbers are calculated](docs/MAINTENANCE.md) · [Refresh history](https://github.com/pawan76542987/pawan76542987/actions)
+[Metric definitions](docs/MAINTENANCE.md) · [Refresh history](https://github.com/pawan76542987/pawan76542987/actions)

@@ -111,9 +111,11 @@ class Metrics(unittest.TestCase):
     def test_local_links_and_svg(self):
         root = Path(__file__).resolve().parents[1]
         text = (root / "README.md").read_text()
-        for path in re.findall(r"\]\(((?:docs|assets)/[^)]+)\)", text):
+        linked = re.findall(r"\]\(((?:docs|assets)/[^)]+)\)", text)
+        linked.extend(re.findall(r'src="(assets/[^"]+)"', text))
+        for path in linked:
             self.assertTrue((root / path).is_file(), path)
-        for path in (root / "assets").glob("*.svg"):
+        for path in (root / "assets").rglob("*.svg"):
             source = path.read_text()
             svg = ElementTree.fromstring(source)
             self.assertIsNotNone(svg.find("{http://www.w3.org/2000/svg}title"))

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="399" viewBox="0 0 360 399" role="img" aria-labelledby="t d">
+<title id="t">Profile summary</title><desc id="d">24 authored PRs, 8 merged and 7 external merges across all available years. 86 public commits in 2026 to date. Current streak of 1 day and longest streak of 7 days.</desc>
+<rect width="360" height="399" rx="15" fill="#101b30"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="90" y="58" fill="#83c4ff" font-size="42" text-anchor="middle" font-weight="700">24</text>
+<text x="90" y="90" fill="#f2f7ff" font-size="20" text-anchor="middle" font-weight="400">Authored PRs</text>
+<text x="90" y="116" fill="#bfd0ea" font-size="16" text-anchor="middle" font-weight="400">All years</text>
+<text x="270" y="58" fill="#bf9aff" font-size="42" text-anchor="middle" font-weight="700">8</text>
+<text x="270" y="90" fill="#f2f7ff" font-size="20" text-anchor="middle" font-weight="400">Merged PRs</text>
+<text x="270" y="116" fill="#bfd0ea" font-size="16" text-anchor="middle" font-weight="400">All years</text>
+<text x="90" y="188" fill="#69f2cc" font-size="42" text-anchor="middle" font-weight="700">7</text>
+<text x="90" y="220" fill="#f2f7ff" font-size="20" text-anchor="middle" font-weight="400">External merges</text>
+<text x="90" y="246" fill="#bfd0ea" font-size="16" text-anchor="middle" font-weight="400">All years</text>
+<text x="270" y="188" fill="#ffcf8e" font-size="42" text-anchor="middle" font-weight="700">86</text>
+<text x="270" y="220" fill="#f2f7ff" font-size="20" text-anchor="middle" font-weight="400">2026 commits</text>
+<text x="270" y="246" fill="#bfd0ea" font-size="16" text-anchor="middle" font-weight="400">Public · YTD</text>
+<text x="180" y="318" fill="#8bddff" font-size="42" text-anchor="middle" font-weight="700">1 / 7</text>
+<text x="180" y="350" fill="#f2f7ff" font-size="20" text-anchor="middle" font-weight="400">Streak days</text>
+<text x="180" y="376" fill="#bfd0ea" font-size="16" text-anchor="middle" font-weight="400">Current / best</text>
+</g>
+</svg>

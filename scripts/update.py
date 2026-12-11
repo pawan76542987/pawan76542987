@@ -1,4 +1,4 @@
-"""Refresh only marked README regions and the five generated charts."""
+"""Refresh marked README regions and their local graphics."""
 import argparse
 from datetime import datetime, timezone
 from html import escape
@@ -49,21 +49,32 @@ def listing(prs, merged):
     return "\n".join(lines) or "None currently listed."
 
 
-def sections(data, current, longest, language_alt, activity_alt):
+def chart_description(svg):
+    description = ElementTree.fromstring(svg).findtext("{http://www.w3.org/2000/svg}desc")
+    return title(description)
+
+
+def sections(data, charts, all_totals, external_totals):
     ext = data["external"]
-    n, merged, active, closed, rate = totals(ext)
+    n, merged, active, closed, rate = external_totals
     orgs = ", ".join(data["orgs"]) or "none"
-    merged_targets = len({p["repo"] for p in ext if p["merged"]})
-    external = f"""**{merged} pull requests merged across {merged_targets} external repositories.**
+    description = escape(ElementTree.fromstring(charts["stats.svg"]).findtext("{http://www.w3.org/2000/svg}desc"))
+    summary = f"""<picture>
+  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
+  <img src="assets/stats.svg" alt="{description}">
+</picture>"""
+    external = f"""![{chart_description(charts['external.svg'])}](assets/external.svg)
 
 ### Recently merged
 
 {listing(ext, True)}
 
-<details>
-<summary>Open work and all-time external PR totals</summary>
+### Open pull requests
 
 {listing(ext, False)}
+
+<details>
+<summary>All-time external PR totals</summary>
 
 Across all outcomes, I’ve submitted {n} public PRs to {data['targets']} external repositories, including those owned by {len(data['orgs'])} organizations ({orgs}).
 
@@ -77,11 +88,13 @@ Across all outcomes, I’ve submitted {n} public PRs to {data['targets']} extern
 </details>
 
 [All external pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3A{github.USER}+-user%3A{github.USER}&type=pullrequests) · [All authored pull requests](https://github.com/search?q=is%3Apr+author%3A{github.USER}+is%3Apublic&type=pullrequests)"""
-    n, merged, active, closed, rate = totals(data["prs"])
+    n, merged, active, closed, rate = all_totals
     days, year = data["days"], data["year"]
     ytd = sum(v for d, v in days.items() if d.startswith(str(year)))
     latest = max((d for d, v in days.items() if v), default="none")
-    streak_text = f"Current streak of {art.duration(current)} and longest streak of {art.duration(longest)}"
+    language_alt = chart_description(charts["languages.svg"])
+    activity_alt = chart_description(charts["activity.svg"])
+    streak_text = chart_description(charts["streak.svg"])
     activity = f"""**{year} to date** · {ytd:,} calendar contributions · {data['commits']:,} public commits by author date on indexed default branches
 
 <details>
@@ -101,15 +114,21 @@ Across all outcomes, I’ve submitted {n} public PRs to {data['targets']} extern
 
 </details>
 
-I currently own **{data['repos']} public repositories** with **{data['stars']} stars** in total. Language shares use code bytes across my public non-forks.
-
-![Language share by bytes · {language_alt}](assets/languages.svg)
+I currently own **{data['repos']} public repositories** with **{data['stars']} stars** in total.
 
 The charts cover 52 weeks ending with my latest active day ({latest}). Streaks use the full calendar since I joined.
 
 ![{activity_alt}](assets/activity.svg)
 
-![{streak_text}](assets/streak.svg)
+![Isometric daily contribution calendar. Taller blocks indicate busier days.](assets/calendar.svg)
+
+[![Animated snake following active contribution days](assets/snake.svg)](assets/snake.svg)
+
+### Language distribution
+
+Language shares use code bytes across my public non-fork repositories.
+
+![Language share by bytes · {language_alt}](assets/languages.svg)
 
 <details>
 <summary>Read the charts as text</summary>
@@ -119,7 +138,7 @@ The charts cover 52 weeks ending with my latest active day ({latest}). Streaks u
 - **Language share by bytes** · {language_alt}
 
 </details>"""
-    return {"external": external, "activity": activity}
+    return {"summary": summary, "external": external, "activity": activity}
 
 
 def replace(text, blocks):
@@ -135,10 +154,15 @@ def write(data, root=ROOT):
     current, longest = streaks(data["days"])
     readme = root / "README.md"
     charts = art.render(data["days"], data["languages"], current, longest)
-    def description(name):
-        return title(ElementTree.fromstring(charts[name]).findtext("{http://www.w3.org/2000/svg}desc"))
-
-    blocks = sections(data, current, longest, description("languages.svg"), description("activity.svg"))
+    all_totals = totals(data["prs"])
+    external_totals = totals(data["external"])
+    merged_targets = len({p["repo"] for p in data["external"] if p["merged"]})
+    summary_values = (all_totals[0], all_totals[1], external_totals[1],
+                      data["year"], data["commits"], current, longest)
+    charts["stats.svg"] = art.summary_card(*summary_values)
+    charts["stats-mobile.svg"] = art.summary_card(*summary_values, mobile=True)
+    charts["external.svg"] = art.external_card(*external_totals[:4], merged_targets)
+    blocks = sections(data, charts, all_totals, external_totals)
     updated = replace(readme.read_text(), blocks)
     files = {readme: updated}
     for name, svg in charts.items():
