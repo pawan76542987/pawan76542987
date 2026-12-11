@@ -6,7 +6,10 @@ I’m **Pawan Uniyara**, a B.Tech Computer Science and Engineering student speci
 
 <!-- summary:start -->
 
-![24 authored PRs, 8 merged and 7 external merges across all available years. 86 public commits in 2026 to date. Current streak of 1 day and longest streak of 7 days.](assets/stats.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
+  <img src="assets/stats.svg" alt="24 authored PRs, 8 merged and 7 external merges across all available years. 86 public commits in 2026 to date. Current streak of 1 day and longest streak of 7 days.">
+</picture>
 
 <!-- summary:end -->
 
@@ -76,6 +79,7 @@ Across all outcomes, I’ve submitted 20 public PRs to 8 external repositories, 
 ## Tools and practice
 
 **Web**<br>
+![HTML5](assets/tools/html5.svg) ![CSS3](assets/tools/css3.svg)
 ![JavaScript](assets/tools/js.svg) ![TypeScript](assets/tools/ts.svg) ![React](assets/tools/react.svg) ![Next.js](assets/tools/next.svg)
 
 **Backend**<br>
@@ -86,6 +90,8 @@ Across all outcomes, I’ve submitted 20 public PRs to 8 external repositories, 
 
 **Development**<br>
 ![Git](assets/tools/git.svg) ![GitHub Actions](assets/tools/actions.svg) ![Vercel](assets/tools/vercel.svg)
+
+![C++](assets/tools/cpp.svg)
 
 I’m practicing **data structures and algorithms in C++** and building more experience with React, Node.js and backend development. I’m also interested in cybersecurity. Away from the keyboard, I play basketball.
 

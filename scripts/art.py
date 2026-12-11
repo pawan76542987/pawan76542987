@@ -58,7 +58,7 @@ def duration(count):
     return f"{count:,} day" + ("" if count == 1 else "s")
 
 
-def summary_card(authored, merged, external_merged, year, commits, current, longest):
+def summary_card(authored, merged, external_merged, year, commits, current, longest, *, mobile=False):
     metrics = [
         (f"{authored:,}", "Authored PRs", "All years", "#83c4ff"),
         (f"{merged:,}", "Merged PRs", "All years", "#bf9aff"),
@@ -68,16 +68,19 @@ def summary_card(authored, merged, external_merged, year, commits, current, long
     ]
     content = []
     for i, (value, name, scope, color) in enumerate(metrics):
-        x = 90 + 180 * i
-        if i:
+        x = 90 + 180 * (i % 2 if mobile else i)
+        y = 130 * (i // 2) if mobile else 0
+        if mobile and i == 4:
+            x = 180
+        if i and not mobile:
             content.append(f'<path d="M{x - 90} 24v91" stroke="#344563"/>')
-        content.extend([label(x, 58, value, 42, color, "middle", 700),
-                        label(x, 90, name, 20, INK, "middle"),
-                        label(x, 116, scope, 16, MUTED, "middle")])
+        content.extend([label(x, y + 58, value, 42, color, "middle", 700),
+                        label(x, y + 90, name, 20, INK, "middle"),
+                        label(x, y + 116, scope, 16, MUTED, "middle")])
     description = (f"{authored:,} authored PRs, {merged:,} merged and {external_merged:,} external merges "
                    f"across all available years. {commits:,} public commits in {year} to date. "
                    f"Current streak of {duration(current)} and longest streak of {duration(longest)}.")
-    return svg("Profile summary", description, 139, content, width=900)
+    return svg("Profile summary", description, 399 if mobile else 139, content, width=360 if mobile else 900)
 
 
 def external_card(submitted, merged, active, closed, merged_targets):

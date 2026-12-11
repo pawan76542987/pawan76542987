@@ -58,7 +58,11 @@ def sections(data, charts, all_totals, external_totals):
     ext = data["external"]
     n, merged, active, closed, rate = external_totals
     orgs = ", ".join(data["orgs"]) or "none"
-    summary = f"![{chart_description(charts['stats.svg'])}](assets/stats.svg)"
+    description = escape(ElementTree.fromstring(charts["stats.svg"]).findtext("{http://www.w3.org/2000/svg}desc"))
+    summary = f"""<picture>
+  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
+  <img src="assets/stats.svg" alt="{description}">
+</picture>"""
     external = f"""![{chart_description(charts['external.svg'])}](assets/external.svg)
 
 ### Recently merged
@@ -153,8 +157,10 @@ def write(data, root=ROOT):
     all_totals = totals(data["prs"])
     external_totals = totals(data["external"])
     merged_targets = len({p["repo"] for p in data["external"] if p["merged"]})
-    charts["stats.svg"] = art.summary_card(all_totals[0], all_totals[1], external_totals[1],
-                                          data["year"], data["commits"], current, longest)
+    summary_values = (all_totals[0], all_totals[1], external_totals[1],
+                      data["year"], data["commits"], current, longest)
+    charts["stats.svg"] = art.summary_card(*summary_values)
+    charts["stats-mobile.svg"] = art.summary_card(*summary_values, mobile=True)
     charts["external.svg"] = art.external_card(*external_totals[:4], merged_targets)
     blocks = sections(data, charts, all_totals, external_totals)
     updated = replace(readme.read_text(), blocks)
