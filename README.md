@@ -8,7 +8,7 @@ I’m **Pawan Uniyara**, a B.Tech Computer Science and Engineering student speci
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
-  <img src="assets/stats.svg" alt="25 authored PRs, 9 merged and 7 external merges across all available years. 90 public commits in 2026 to date. Current streak of 2 days and longest streak of 7 days.">
+  <img src="assets/stats.svg" alt="27 authored PRs, 9 merged and 7 external merges across all available years. 90 public commits in 2026 to date. Current streak of 2 days and longest streak of 7 days.">
 </picture>
 
 <!-- summary:end -->
@@ -36,7 +36,7 @@ I added a statistics endpoint to Omni, updated Commune’s CI to reject mismatch
 
 <!-- external:start -->
 
-![7 merged PRs across 5 external repositories. 20 submitted, 3 open and 10 closed without merging.](assets/external.svg)
+![7 merged PRs across 5 external repositories. 21 submitted, 4 open and 10 closed without merging.](assets/external.svg)
 
 ### Recently merged
 
@@ -51,6 +51,8 @@ I added a statistics endpoint to Omni, updated Commune’s CI to reject mismatch
 
 ### Open pull requests
 
+- [Haseeb-MernStack/commune#680](https://github.com/Haseeb-MernStack/commune/pull/680) · Open<br>
+  ci\(docs\): validate docs/openapi.yaml with Redocly
 - [tldr-pages/tldr#25503](https://github.com/tldr-pages/tldr/pull/25503) · Open<br>
   git-switch: add Hindi translation
 - [hub-anand14/-product-review-management-system#10](https://github.com/hub-anand14/-product-review-management-system/pull/10) · Open<br>
@@ -61,14 +63,14 @@ I added a statistics endpoint to Omni, updated Commune’s CI to reject mismatch
 <details>
 <summary>All-time external PR totals</summary>
 
-Across all outcomes, I’ve submitted 20 public PRs to 8 external repositories, including those owned by 3 organizations (labthings, processing, tldr-pages).
+Across all outcomes, I’ve submitted 21 public PRs to 8 external repositories, including those owned by 3 organizations (labthings, processing, tldr-pages).
 
 | External PRs | All available years |
 | --- | ---: |
 | Merged | 7 |
-| Open | 3 |
+| Open | 4 |
 | Closed without merging | 10 |
-| Merged as a share of all submitted | 35.0% |
+| Merged as a share of all submitted | 33.3% |
 
 </details>
 
@@ -101,19 +103,19 @@ I’m practicing **data structures and algorithms in C++** and building more exp
 
 <!-- activity:start -->
 
-**2026 to date** · 153 calendar contributions · 90 public commits by author date on indexed default branches
+**2026 to date** · 155 calendar contributions · 90 public commits by author date on indexed default branches
 
 <details>
 <summary>All-time contributions, pull requests, issues and reviews</summary>
 
 | Public profile | All available years |
 | --- | ---: |
-| Calendar contributions since joining | 160 |
-| Pull requests authored, including my repositories | 25 |
+| Calendar contributions since joining | 162 |
+| Pull requests authored, including my repositories | 27 |
 | Merged | 9 |
-| Open | 4 |
-| Closed without merging | 12 |
-| Merged as a share of all authored | 36.0% |
+| Open | 5 |
+| Closed without merging | 13 |
+| Merged as a share of all authored | 33.3% |
 | Issues opened | 0 |
 | Reviews submitted | 1 |
 | Distinct pull requests reviewed | 1 |
@@ -124,7 +126,7 @@ I currently own **39 public repositories** with **2 stars** in total.
 
 The charts cover 52 weeks ending with my latest active day (2026-12-11). Streaks use the full calendar since I joined.
 
-![153 contributions over 52 weeks. Peak week totaled 20. Final week may be partial.](assets/activity.svg)
+![155 contributions over 52 weeks. Peak week totaled 22. Final week may be partial.](assets/activity.svg)
 
 ![Isometric daily contribution calendar. Taller blocks indicate busier days.](assets/calendar.svg)
 
@@ -134,14 +136,14 @@ The charts cover 52 weeks ending with my latest active day (2026-12-11). Streaks
 
 Language shares use code bytes across my public non-fork repositories.
 
-![Language share by bytes · JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.6%, Python 6.1%, Remaining languages 7.1%](assets/languages.svg)
+![Language share by bytes · JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.5%, Python 6.1%, Remaining languages 7.1%](assets/languages.svg)
 
 <details>
 <summary>Read the charts as text</summary>
 
-- **Weekly activity** · 153 contributions over 52 weeks. Peak week totaled 20. Final week may be partial.
+- **Weekly activity** · 155 contributions over 52 weeks. Peak week totaled 22. Final week may be partial.
 - **Streaks** · Current 2 days. Longest 7 days.
-- **Language share by bytes** · JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.6%, Python 6.1%, Remaining languages 7.1%
+- **Language share by bytes** · JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.5%, Python 6.1%, Remaining languages 7.1%
 
 </details>
 

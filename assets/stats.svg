@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="139" viewBox="0 0 900 139" role="img" aria-labelledby="t d">
-<title id="t">Profile summary</title><desc id="d">25 authored PRs, 9 merged and 7 external merges across all available years. 90 public commits in 2026 to date. Current streak of 2 days and longest streak of 7 days.</desc>
+<title id="t">Profile summary</title><desc id="d">27 authored PRs, 9 merged and 7 external merges across all available years. 90 public commits in 2026 to date. Current streak of 2 days and longest streak of 7 days.</desc>
 <rect width="900" height="139" rx="15" fill="#101b30"/>
 <g font-family="Segoe UI,Arial,sans-serif">
-<text x="90" y="58" fill="#83c4ff" font-size="42" text-anchor="middle" font-weight="700">25</text>
+<text x="90" y="58" fill="#83c4ff" font-size="42" text-anchor="middle" font-weight="700">27</text>
 <text x="90" y="90" fill="#f2f7ff" font-size="20" text-anchor="middle" font-weight="400">Authored PRs</text>
 <text x="90" y="116" fill="#bfd0ea" font-size="16" text-anchor="middle" font-weight="400">All years</text>
 <path d="M180 24v91" stroke="#344563"/>
