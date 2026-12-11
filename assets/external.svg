@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" role="img" aria-labelledby="t d">
+<title id="t">External public pull requests</title><desc id="d">7 merged PRs across 5 external repositories. 20 submitted, 3 open and 10 closed without merging.</desc>
+<rect width="900" height="122" rx="15" fill="#101b30"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(36 37)" fill="none" stroke="#bd9bff" stroke-width="4"><circle cx="5" cy="4" r="5"/><circle cx="5" cy="43" r="5"/><circle cx="39" cy="27" r="5"/><path d="M5 9v29M5 11q7 16 29 16"/></g>
+<text x="110" y="56" fill="#d2baff" font-size="32" text-anchor="start" font-weight="700">7 merged PRs</text>
+<text x="110" y="88" fill="#bfd0ea" font-size="19" text-anchor="start" font-weight="400">Across 5 external repositories</text>
+<text x="471" y="55" fill="#72b4ff" font-size="33" text-anchor="middle" font-weight="700">20</text>
+<text x="471" y="87" fill="#f2f7ff" font-size="18" text-anchor="middle" font-weight="400">Submitted</text>
+<text x="609" y="55" fill="#65ebbd" font-size="33" text-anchor="middle" font-weight="700">3</text>
+<text x="609" y="87" fill="#f2f7ff" font-size="18" text-anchor="middle" font-weight="400">Open</text>
+<text x="758" y="55" fill="#ffc98a" font-size="33" text-anchor="middle" font-weight="700">10</text>
+<text x="758" y="87" fill="#f2f7ff" font-size="18" text-anchor="middle" font-weight="400">Closed unmerged</text>
+</g>
+</svg>

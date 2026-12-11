@@ -11,12 +11,12 @@ BLUE = "#72b4ff"
 PALETTE = (BLUE, "#b69aff", MINT, "#ffba80", "#f395c2", "#a0aec4")
 
 
-def svg(title, description, height, content):
+def svg(title, description, height, content, width=832):
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="832" height="{height}" '
-        f'viewBox="0 0 832 {height}" role="img" aria-labelledby="t d">\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="t d">\n'
         f'<title id="t">{escape(title)}</title><desc id="d">{escape(description)}</desc>\n'
-        f'<rect width="832" height="{height}" rx="15" fill="#101b30"/>\n'
+        f'<rect width="{width}" height="{height}" rx="15" fill="#101b30"/>\n'
         '<g font-family="Segoe UI,Arial,sans-serif">\n'
         + "\n".join(content) + "\n</g>\n</svg>\n"
     )
@@ -56,6 +56,48 @@ def languages_chart(languages):
 
 def duration(count):
     return f"{count:,} day" + ("" if count == 1 else "s")
+
+
+def summary_card(authored, merged, external_merged, year, commits, current, longest):
+    metrics = [
+        (f"{authored:,}", "Authored PRs", "All years", "#83c4ff"),
+        (f"{merged:,}", "Merged PRs", "All years", "#bf9aff"),
+        (f"{external_merged:,}", "External merges", "All years", "#69f2cc"),
+        (f"{commits:,}", f"{year} commits", "Public · YTD", "#ffcf8e"),
+        (f"{current:,} / {longest:,}", "Streak days", "Current / best", "#8bddff"),
+    ]
+    content = []
+    for i, (value, name, scope, color) in enumerate(metrics):
+        x = 90 + 180 * i
+        if i:
+            content.append(f'<path d="M{x - 90} 24v91" stroke="#344563"/>')
+        content.extend([label(x, 58, value, 42, color, "middle", 700),
+                        label(x, 90, name, 20, INK, "middle"),
+                        label(x, 116, scope, 16, MUTED, "middle")])
+    description = (f"{authored:,} authored PRs, {merged:,} merged and {external_merged:,} external merges "
+                   f"across all available years. {commits:,} public commits in {year} to date. "
+                   f"Current streak of {duration(current)} and longest streak of {duration(longest)}.")
+    return svg("Profile summary", description, 139, content, width=900)
+
+
+def external_card(submitted, merged, active, closed, merged_targets):
+    targets = f"{merged_targets:,} external " + ("repository" if merged_targets == 1 else "repositories")
+    headline = f"{merged:,} merged " + ("PR" if merged == 1 else "PRs")
+    content = [
+        '<g transform="translate(36 37)" fill="none" stroke="#bd9bff" stroke-width="4">'
+        '<circle cx="5" cy="4" r="5"/><circle cx="5" cy="43" r="5"/><circle cx="39" cy="27" r="5"/>'
+        '<path d="M5 9v29M5 11q7 16 29 16"/></g>',
+        label(110, 56, headline, 32, "#d2baff", weight=700),
+        label(110, 88, f"Across {targets}", 19, MUTED),
+    ]
+    for x, count, name, color in [(471, submitted, "Submitted", BLUE),
+                                  (609, active, "Open", MINT),
+                                  (758, closed, "Closed unmerged", "#ffc98a")]:
+        content.extend([label(x, 55, f"{count:,}", 33, color, "middle", 700),
+                        label(x, 87, name, 18, INK, "middle")])
+    description = (f"{headline} across {targets}. {submitted:,} submitted, "
+                   f"{active:,} open and {closed:,} closed without merging.")
+    return svg("External public pull requests", description, 122, content, width=900)
 
 
 def streak_chart(current, longest):
