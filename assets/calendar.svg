@@ -176,6 +176,7 @@
 <g transform="translate(436 133)" fill="#283952"><title>2026-06-24 · 0</title><path opacity=".55" d="M-6 0l8 6v2l-8 -6Z"/><path opacity=".76" d="M2 6l5 -1v2l-5 1Z"/><path d="M-6 0l5 -1 8 6 -5 1Z"/></g>
 <g transform="translate(557 133)" fill="#283952"><title>2026-08-20 · 0</title><path opacity=".55" d="M-6 0l8 6v2l-8 -6Z"/><path opacity=".76" d="M2 6l5 -1v2l-5 1Z"/><path d="M-6 0l5 -1 8 6 -5 1Z"/></g>
 <g transform="translate(678 133)" fill="#283952"><title>2026-10-16 · 0</title><path opacity=".55" d="M-6 0l8 6v2l-8 -6Z"/><path opacity=".76" d="M2 6l5 -1v2l-5 1Z"/><path d="M-6 0l5 -1 8 6 -5 1Z"/></g>
+<g transform="translate(799 120)" fill="#72b4ff"><title>2026-12-12 · 1</title><path opacity=".55" d="M-6 0l8 6v15l-8 -6Z"/><path opacity=".76" d="M2 6l5 -1v15l-5 1Z"/><path d="M-6 0l5 -1 8 6 -5 1Z"/></g>
 <g transform="translate(59 134)" fill="#283952"><title>2025-12-28 · 0</title><path opacity=".55" d="M-6 0l8 6v2l-8 -6Z"/><path opacity=".76" d="M2 6l5 -1v2l-5 1Z"/><path d="M-6 0l5 -1 8 6 -5 1Z"/></g>
 <g transform="translate(180 134)" fill="#283952"><title>2026-02-23 · 0</title><path opacity=".55" d="M-6 0l8 6v2l-8 -6Z"/><path opacity=".76" d="M2 6l5 -1v2l-5 1Z"/><path d="M-6 0l5 -1 8 6 -5 1Z"/></g>
 <g transform="translate(301 134)" fill="#283952"><title>2026-04-21 · 0</title><path opacity=".55" d="M-6 0l8 6v2l-8 -6Z"/><path opacity=".76" d="M2 6l5 -1v2l-5 1Z"/><path d="M-6 0l5 -1 8 6 -5 1Z"/></g>
@@ -367,6 +368,6 @@
 <g transform="translate(85 184)" fill="#283952"><title>2025-12-20 · 0</title><path opacity=".55" d="M-6 0l8 6v2l-8 -6Z"/><path opacity=".76" d="M2 6l5 -1v2l-5 1Z"/><path d="M-6 0l5 -1 8 6 -5 1Z"/></g>
 <text x="26" y="222" fill="#bfd0ea" font-size="21" text-anchor="start" font-weight="400">2025-12-14</text>
 <text x="416" y="222" fill="#bfd0ea" font-size="21" text-anchor="middle" font-weight="400">Daily peak  11</text>
-<text x="806" y="222" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">2026-12-11</text>
+<text x="806" y="222" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">2026-12-12</text>
 </g>
 </svg>

@@ -8,7 +8,7 @@ I’m **Pawan Uniyara**, a B.Tech Computer Science and Engineering student speci
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
-  <img src="assets/stats.svg" alt="27 authored PRs, 9 merged and 7 external merges across all available years. 90 public commits in 2026 to date. Current streak of 2 days and longest streak of 7 days.">
+  <img src="assets/stats.svg" alt="27 authored PRs, 10 merged and 8 external merges across all available years. 91 public commits in 2026 to date. Current streak of 3 days and longest streak of 7 days.">
 </picture>
 
 <!-- summary:end -->
@@ -36,23 +36,21 @@ I added a statistics endpoint to Omni, updated Commune’s CI to reject mismatch
 
 <!-- external:start -->
 
-![7 merged PRs across 5 external repositories. 21 submitted, 4 open and 10 closed without merging.](assets/external.svg)
+![8 merged PRs across 5 external repositories. 21 submitted, 3 open and 10 closed without merging.](assets/external.svg)
 
 ### Recently merged
 
+- [Haseeb-MernStack/commune#680](https://github.com/Haseeb-MernStack/commune/pull/680) · Merged 2026-12-12<br>
+  ci\(docs\): validate docs/openapi.yaml with Redocly
 - [Haseeb-MernStack/commune#650](https://github.com/Haseeb-MernStack/commune/pull/650) · Merged 2026-12-08<br>
   ci: use npm ci in workflows so a broken lockfile fails before merge
 - [labthings/labthings-fastapi#440](https://github.com/labthings/labthings-fastapi/pull/440) · Merged 2026-12-07<br>
   Raise minimum AnyIO version to 4.14
 - [Haseeb-MernStack/commune#614](https://github.com/Haseeb-MernStack/commune/pull/614) · Merged 2026-12-06<br>
   fix\(web\): improve focus outline contrast and visibility
-- [Fall1ar/Omni#42](https://github.com/Fall1ar/Omni/pull/42) · Merged 2026-12-05<br>
-  feat\(hub\): validate plugin types with an enum
 
 ### Open pull requests
 
-- [Haseeb-MernStack/commune#680](https://github.com/Haseeb-MernStack/commune/pull/680) · Open<br>
-  ci\(docs\): validate docs/openapi.yaml with Redocly
 - [tldr-pages/tldr#25503](https://github.com/tldr-pages/tldr/pull/25503) · Open<br>
   git-switch: add Hindi translation
 - [hub-anand14/-product-review-management-system#10](https://github.com/hub-anand14/-product-review-management-system/pull/10) · Open<br>
@@ -67,10 +65,10 @@ Across all outcomes, I’ve submitted 21 public PRs to 8 external repositories, 
 
 | External PRs | All available years |
 | --- | ---: |
-| Merged | 7 |
-| Open | 4 |
+| Merged | 8 |
+| Open | 3 |
 | Closed without merging | 10 |
-| Merged as a share of all submitted | 33.3% |
+| Merged as a share of all submitted | 38.1% |
 
 </details>
 
@@ -103,19 +101,19 @@ I’m practicing **data structures and algorithms in C++** and building more exp
 
 <!-- activity:start -->
 
-**2026 to date** · 155 calendar contributions · 90 public commits by author date on indexed default branches
+**2026 to date** · 156 calendar contributions · 91 public commits by author date on indexed default branches
 
 <details>
 <summary>All-time contributions, pull requests, issues and reviews</summary>
 
 | Public profile | All available years |
 | --- | ---: |
-| Calendar contributions since joining | 162 |
+| Calendar contributions since joining | 163 |
 | Pull requests authored, including my repositories | 27 |
-| Merged | 9 |
-| Open | 5 |
+| Merged | 10 |
+| Open | 4 |
 | Closed without merging | 13 |
-| Merged as a share of all authored | 33.3% |
+| Merged as a share of all authored | 37.0% |
 | Issues opened | 0 |
 | Reviews submitted | 1 |
 | Distinct pull requests reviewed | 1 |
@@ -124,9 +122,9 @@ I’m practicing **data structures and algorithms in C++** and building more exp
 
 I currently own **39 public repositories** with **2 stars** in total.
 
-The charts cover 52 weeks ending with my latest active day (2026-12-11). Streaks use the full calendar since I joined.
+The charts cover 52 weeks ending with my latest active day (2026-12-12). Streaks use the full calendar since I joined.
 
-![155 contributions over 52 weeks. Peak week totaled 22. Final week may be partial.](assets/activity.svg)
+![156 contributions over 52 weeks. Peak week totaled 23. Final week may be partial.](assets/activity.svg)
 
 ![Isometric daily contribution calendar. Taller blocks indicate busier days.](assets/calendar.svg)
 
@@ -141,8 +139,8 @@ Language shares use code bytes across my public non-fork repositories.
 <details>
 <summary>Read the charts as text</summary>
 
-- **Weekly activity** · 155 contributions over 52 weeks. Peak week totaled 22. Final week may be partial.
-- **Streaks** · Current 2 days. Longest 7 days.
+- **Weekly activity** · 156 contributions over 52 weeks. Peak week totaled 23. Final week may be partial.
+- **Streaks** · Current 3 days. Longest 7 days.
 - **Language share by bytes** · JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.5%, Python 6.1%, Remaining languages 7.1%
 
 </details>
