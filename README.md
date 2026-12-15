@@ -1,6 +1,6 @@
 ![Pawan Uniyara · Full-stack development and public contributions · Seeking a Summer 2027 software engineering internship](assets/header.svg)
 
-[![Portfolio](assets/links/portfolio.svg)](https://https://www.pawanuniyara.tech/) [![LinkedIn](assets/links/linkedin.svg)](https://www.linkedin.com/in/pawan-uniyara-595b1a37b/) [![Email](assets/links/mail.svg)](mailto:pmm60718@gmail.com) [![GitHub repositories](assets/links/github.svg)](https://github.com/pawan76542987?tab=repositories)
+[![Portfolio](assets/links/portfolio.svg)](https://www.pawanuniyara.tech/) [![LinkedIn](assets/links/linkedin.svg)](https://www.linkedin.com/in/pawan-uniyara-595b1a37b/) [![Email](assets/links/mail.svg)](mailto:pmm60718@gmail.com) [![GitHub repositories](assets/links/github.svg)](https://github.com/pawan76542987?tab=repositories)
 
 I’m **Pawan Uniyara**, a B.Tech Computer Science and Engineering student specializing in AI & ML, expecting to graduate in **2029**. I build full-stack applications and study how to test them. **I’m looking for a Summer 2027 software engineering internship.**
 
