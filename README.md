@@ -8,7 +8,7 @@ I’m **Pawan Uniyara**, a B.Tech Computer Science and Engineering student speci
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
-  <img src="assets/stats.svg" alt="28 authored PRs, 11 merged and 9 external merges across all available years. 94 public commits in 2026 to date. Current streak of 2 days and longest streak of 7 days.">
+  <img src="assets/stats.svg" alt="28 authored PRs, 11 merged and 9 external merges across all available years. 96 public commits in 2026 to date. Current streak of 0 days and longest streak of 7 days.">
 </picture>
 
 <!-- summary:end -->
@@ -101,7 +101,7 @@ I’m practicing **data structures and algorithms in C++** and building more exp
 
 <!-- activity:start -->
 
-**2026 to date** · 160 calendar contributions · 94 public commits by author date on indexed default branches
+**2026 to date** · 160 calendar contributions · 96 public commits by author date on indexed default branches
 
 <details>
 <summary>All-time contributions, pull requests, issues and reviews</summary>
@@ -140,7 +140,7 @@ Language shares use code bytes across my public non-fork repositories.
 <summary>Read the charts as text</summary>
 
 - **Weekly activity** · 160 contributions over 52 weeks. Peak week totaled 23. Final week may be partial.
-- **Streaks** · Current 2 days. Longest 7 days.
+- **Streaks** · Current 0 days. Longest 7 days.
 - **Language share by bytes** · JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.5%, Python 6.1%, Remaining languages 7.1%
 
 </details>
