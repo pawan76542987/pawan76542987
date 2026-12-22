@@ -8,7 +8,7 @@ I’m **Pawan Uniyara**, a B.Tech Computer Science and Engineering student speci
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
-  <img src="assets/stats.svg" alt="29 authored PRs, 11 merged and 9 external merges across all available years. 96 public commits in 2026 to date. Current streak of 0 days and longest streak of 7 days.">
+  <img src="assets/stats.svg" alt="29 authored PRs, 11 merged and 9 external merges across all available years. 96 public commits in 2026 to date. Current streak of 1 day and longest streak of 7 days.">
 </picture>
 
 <!-- summary:end -->
@@ -103,14 +103,14 @@ I’m practicing **data structures and algorithms in C++** and building more exp
 
 <!-- activity:start -->
 
-**2026 to date** · 161 calendar contributions · 96 public commits by author date on indexed default branches
+**2026 to date** · 162 calendar contributions · 96 public commits by author date on indexed default branches
 
 <details>
 <summary>All-time contributions, pull requests, issues and reviews</summary>
 
 | Public profile | All available years |
 | --- | ---: |
-| Calendar contributions since joining | 168 |
+| Calendar contributions since joining | 169 |
 | Pull requests authored, including my repositories | 29 |
 | Merged | 11 |
 | Open | 5 |
@@ -122,11 +122,11 @@ I’m practicing **data structures and algorithms in C++** and building more exp
 
 </details>
 
-I currently own **39 public repositories** with **2 stars** in total.
+I currently own **40 public repositories** with **2 stars** in total.
 
-The charts cover 52 weeks ending with my latest active day (2026-12-19). Streaks use the full calendar since I joined.
+The charts cover 52 weeks ending with my latest active day (2026-12-22). Streaks use the full calendar since I joined.
 
-![161 contributions over 52 weeks. Peak week totaled 23. Final week may be partial.](assets/activity.svg)
+![162 contributions over 52 weeks. Peak week totaled 23. Final week may be partial.](assets/activity.svg)
 
 ![Isometric daily contribution calendar. Taller blocks indicate busier days.](assets/calendar.svg)
 
@@ -141,8 +141,8 @@ Language shares use code bytes across my public non-fork repositories.
 <details>
 <summary>Read the charts as text</summary>
 
-- **Weekly activity** · 161 contributions over 52 weeks. Peak week totaled 23. Final week may be partial.
-- **Streaks** · Current 0 days. Longest 7 days.
+- **Weekly activity** · 162 contributions over 52 weeks. Peak week totaled 23. Final week may be partial.
+- **Streaks** · Current 1 day. Longest 7 days.
 - **Language share by bytes** · JavaScript 46.1%, HTML 16.4%, Jupyter Notebook 14.7%, TypeScript 9.5%, Python 6.1%, Remaining languages 7.1%
 
 </details>

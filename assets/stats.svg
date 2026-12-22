@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="139" viewBox="0 0 900 139" role="img" aria-labelledby="t d">
-<title id="t">Profile summary</title><desc id="d">29 authored PRs, 11 merged and 9 external merges across all available years. 96 public commits in 2026 to date. Current streak of 0 days and longest streak of 7 days.</desc>
+<title id="t">Profile summary</title><desc id="d">29 authored PRs, 11 merged and 9 external merges across all available years. 96 public commits in 2026 to date. Current streak of 1 day and longest streak of 7 days.</desc>
 <rect width="900" height="139" rx="15" fill="#101b30"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="90" y="58" fill="#83c4ff" font-size="42" text-anchor="middle" font-weight="700">29</text>
@@ -18,7 +18,7 @@
 <text x="630" y="90" fill="#f2f7ff" font-size="20" text-anchor="middle" font-weight="400">2026 commits</text>
 <text x="630" y="116" fill="#bfd0ea" font-size="16" text-anchor="middle" font-weight="400">Public · YTD</text>
 <path d="M720 24v91" stroke="#344563"/>
-<text x="810" y="58" fill="#8bddff" font-size="42" text-anchor="middle" font-weight="700">0 / 7</text>
+<text x="810" y="58" fill="#8bddff" font-size="42" text-anchor="middle" font-weight="700">1 / 7</text>
 <text x="810" y="90" fill="#f2f7ff" font-size="20" text-anchor="middle" font-weight="400">Streak days</text>
 <text x="810" y="116" fill="#bfd0ea" font-size="16" text-anchor="middle" font-weight="400">Current / best</text>
 </g>
