@@ -359,17 +359,18 @@
 <rect x="777" y="85" width="12" height="12" rx="3" fill="#283952"><title>2026-12-17 · 0</title></rect>
 <rect x="777" y="100" width="12" height="12" rx="3" fill="#283952"><title>2026-12-18 · 0</title></rect>
 <rect x="777" y="115" width="12" height="12" rx="3" fill="#72b4ff"><title>2026-12-19 · 1</title></rect>
+<rect x="792" y="70" width="12" height="12" rx="3" fill="#72b4ff"><title>2026-12-23 · 1</title></rect>
 <rect x="792" y="55" width="12" height="12" rx="3" fill="#72b4ff"><title>2026-12-22 · 1</title></rect>
 <rect x="792" y="40" width="12" height="12" rx="3" fill="#283952"><title>2026-12-21 · 0</title></rect>
 <rect x="792" y="25" width="12" height="12" rx="3" fill="#283952"><title>2026-12-20 · 0</title></rect>
 <circle cx="63" cy="106" r="5" fill="#fff"/>
 <style>.trail{opacity:0}@media (prefers-reduced-motion:no-preference){.trail{opacity:1;animation:travel 18s linear 2 forwards}@keyframes travel{from{stroke-dashoffset:45}to{stroke-dashoffset:-1000}}}</style>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path class="trail" pathLength="1000" d="M63,106 138,106 183,91 183,121 198,61 213,91 363,76 378,106 378,91 378,76 378,61 378,46 393,46 393,76 408,46 408,31 528,121 528,76 543,91 543,106 558,91 603,31 603,46 603,61 603,76 618,121 618,91 633,31 633,91 648,121 648,46 648,31 663,31 663,61 738,121 738,106 738,76 753,31 753,76 753,91 753,106 753,121 768,121 768,106 768,91 768,61 768,46 768,31 783,61 783,76 783,121 798,61" stroke="#ac91ff" stroke-width="9" stroke-dasharray="45 1100"/>
-<path class="trail" pathLength="1000" d="M63,106 138,106 183,91 183,121 198,61 213,91 363,76 378,106 378,91 378,76 378,61 378,46 393,46 393,76 408,46 408,31 528,121 528,76 543,91 543,106 558,91 603,31 603,46 603,61 603,76 618,121 618,91 633,31 633,91 648,121 648,46 648,31 663,31 663,61 738,121 738,106 738,76 753,31 753,76 753,91 753,106 753,121 768,121 768,106 768,91 768,61 768,46 768,31 783,61 783,76 783,121 798,61" stroke="#fff" stroke-width="10" stroke-dasharray="0 44 1 1100"/>
+<path class="trail" pathLength="1000" d="M63,106 138,106 183,91 183,121 198,61 213,91 363,76 378,106 378,91 378,76 378,61 378,46 393,46 393,76 408,46 408,31 528,121 528,76 543,91 543,106 558,91 603,31 603,46 603,61 603,76 618,121 618,91 633,31 633,91 648,121 648,46 648,31 663,31 663,61 738,121 738,106 738,76 753,31 753,76 753,91 753,106 753,121 768,121 768,106 768,91 768,61 768,46 768,31 783,61 783,76 783,121 798,76 798,61" stroke="#ac91ff" stroke-width="9" stroke-dasharray="45 1100"/>
+<path class="trail" pathLength="1000" d="M63,106 138,106 183,91 183,121 198,61 213,91 363,76 378,106 378,91 378,76 378,61 378,46 393,46 393,76 408,46 408,31 528,121 528,76 543,91 543,106 558,91 603,31 603,46 603,61 603,76 618,121 618,91 633,31 633,91 648,121 648,46 648,31 663,31 663,61 738,121 738,106 738,76 753,31 753,76 753,91 753,106 753,121 768,121 768,106 768,91 768,61 768,46 768,31 783,61 783,76 783,121 798,76 798,61" stroke="#fff" stroke-width="10" stroke-dasharray="0 44 1 1100"/>
 </g>
 <text x="26" y="167" fill="#bfd0ea" font-size="21" text-anchor="start" font-weight="400">2025-12-28</text>
 <text x="416" y="167" fill="#bfd0ea" font-size="21" text-anchor="middle" font-weight="400">Daily peak  11</text>
-<text x="806" y="167" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">2026-12-22</text>
+<text x="806" y="167" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">2026-12-23</text>
 </g>
 </svg>
