@@ -8,7 +8,7 @@ I’m **Pawan Uniyara**, a B.Tech Computer Science and Engineering student speci
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
-  <img src="assets/stats.svg" alt="29 authored PRs, 12 merged and 10 external merges across all available years. 97 public commits in 2026 to date. Current streak of 0 days and longest streak of 7 days.">
+  <img src="assets/stats.svg" alt="29 authored PRs, 12 merged and 10 external merges across all available years. 95 public commits in 2026 to date. Current streak of 0 days and longest streak of 7 days.">
 </picture>
 
 <!-- summary:end -->
@@ -101,7 +101,7 @@ I’m practicing **data structures and algorithms in C++** and building more exp
 
 <!-- activity:start -->
 
-**2026 to date** · 163 calendar contributions · 97 public commits by author date on indexed default branches
+**2026 to date** · 163 calendar contributions · 95 public commits by author date on indexed default branches
 
 <details>
 <summary>All-time contributions, pull requests, issues and reviews</summary>
