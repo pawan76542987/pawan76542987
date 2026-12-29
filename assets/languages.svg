@@ -3,19 +3,19 @@
 <rect width="832" height="219" rx="15" fill="#101b30"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="26" y="38" fill="#f2f7ff" font-size="25" text-anchor="start" font-weight="600">Language share by bytes</text>
-<rect x="26" y="58" width="359.66" height="17" fill="#72b4ff"/>
+<rect x="26" y="58" width="359.67" height="17" fill="#72b4ff"/>
 <circle cx="32" cy="108" r="6" fill="#72b4ff"/>
 <text x="48" y="115" fill="#f2f7ff" font-size="20" text-anchor="start" font-weight="400">JavaScript</text>
 <text x="404" y="115" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">46.1%</text>
-<rect x="385.66" y="58" width="127.81" height="17" fill="#b69aff"/>
+<rect x="385.67" y="58" width="127.81" height="17" fill="#b69aff"/>
 <circle cx="432" cy="108" r="6" fill="#b69aff"/>
 <text x="448" y="115" fill="#f2f7ff" font-size="20" text-anchor="start" font-weight="400">HTML</text>
 <text x="804" y="115" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">16.4%</text>
-<rect x="513.47" y="58" width="114.70" height="17" fill="#65ebbd"/>
+<rect x="513.48" y="58" width="114.70" height="17" fill="#65ebbd"/>
 <circle cx="32" cy="146" r="6" fill="#65ebbd"/>
 <text x="48" y="153" fill="#f2f7ff" font-size="20" text-anchor="start" font-weight="400">Jupyter Notebook</text>
 <text x="404" y="153" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">14.7%</text>
-<rect x="628.17" y="58" width="74.48" height="17" fill="#ffba80"/>
+<rect x="628.18" y="58" width="74.47" height="17" fill="#ffba80"/>
 <circle cx="432" cy="146" r="6" fill="#ffba80"/>
 <text x="448" y="153" fill="#f2f7ff" font-size="20" text-anchor="start" font-weight="400">TypeScript</text>
 <text x="804" y="153" fill="#bfd0ea" font-size="21" text-anchor="end" font-weight="400">9.5%</text>
